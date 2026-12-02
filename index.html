@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Habit Tracker</title>
+<style>
+body{font-family:Arial;background:#f0fdf4;padding:30px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input{padding:12px;width:65%;box-sizing:border-box}
+button{padding:12px;background:#16a34a;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#dcfce7;margin:10px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Daily Habit Tracker</h1>
+<input id="habit" placeholder="Enter a habit">
+<button onclick="add()">Add</button>
+<ul id="list"></ul>
+<p id="summary"></p>
+</main>
+<script>
+let habits=JSON.parse(localStorage.getItem("habits")||"[]");
+function render(){
+list.innerHTML="";
+habits.forEach((h,i)=>{
+let li=document.createElement("li");
+let label=document.createElement("label");
+let cb=document.createElement("input");
+cb.type="checkbox";cb.checked=h.done;
+cb.onchange=()=>{habits[i].done=cb.checked;save()};
+label.append(cb,document.createTextNode(" "+h.name));
+let del=document.createElement("button");
+del.textContent="Delete";
+del.onclick=()=>{habits.splice(i,1);save()};
+li.append(label,del);list.append(li);
+});
+summary.textContent=`Completed: ${habits.filter(h=>h.done).length} / ${habits.length}`;
+}
+function save(){
+localStorage.setItem("habits",JSON.stringify(habits));render();
+}
+function add(){
+let v=habit.value.trim();
+if(!v)return;
+habits.push({name:v,done:false});
+habit.value="";save();
+}
+render();
+</script>
+</body>
+</html>
