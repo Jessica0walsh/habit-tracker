@@ -2,3 +2,5 @@
 Add your daily habits and update their completion status regularly.
 ## Example
 Track a daily habit of reading for 20 minutes.
+## Project Goals
+Encourage consistency in daily habits.
