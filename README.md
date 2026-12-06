@@ -4,3 +4,6 @@ Add your daily habits and update their completion status regularly.
 Track a daily habit of reading for 20 minutes.
 ## Project Goals
 Encourage consistency in daily habits.
+## Key Benefits
+- Consistent habit monitoring
+- Better daily routines
