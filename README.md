@@ -7,3 +7,5 @@ Encourage consistency in daily habits.
 ## Key Benefits
 - Consistent habit monitoring
 - Better daily routines
+## Future Improvements
+- Add weekly habit summaries.
