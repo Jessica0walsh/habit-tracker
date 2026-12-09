@@ -9,3 +9,5 @@ Encourage consistency in daily habits.
 - Better daily routines
 ## Future Improvements
 - Add weekly habit summaries.
+## Usage Tips
+Update habit records at the end of each day.
