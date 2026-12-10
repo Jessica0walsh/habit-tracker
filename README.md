@@ -11,3 +11,5 @@ Encourage consistency in daily habits.
 - Add weekly habit summaries.
 ## Usage Tips
 Update habit records at the end of each day.
+## Testing Checklist
+- [ ] Verify daily habit completion updates.
